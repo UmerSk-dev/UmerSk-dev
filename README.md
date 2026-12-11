@@ -2,7 +2,6 @@
   
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:050505,35:201700,70:755817,100:E8C96A&text=UMER%20SHAIKH&fontSize=40&fontColor=FFF0B0&fontAlignY=40&desc=ENGINEERING%20THE%20EXTRAORDINARY&descAlignY=62&descSize=11&animation=fadeIn" alt="Umer Shaikh banner"/>
 
-
 <img width="100%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2200&pause=700&color=E5C76B&center=true&vCenter=true&width=380&height=70&lines=JAVA+%7C+DSA+%7C+BACKEND;BUILDING+SYSTEMS%2C+NOT+JUST+PROJECTS;LEARNING.+BUILDING.+REPEATING." alt="Developer introduction"/>
 
 <a href="https://github.com/UmerSk-dev?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-080808?style=for-the-badge&logo=github&logoColor=E5C76B" alt="Explore projects"/></a>
